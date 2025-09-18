@@ -19,7 +19,7 @@ export function PortfolioSection() {
         "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
       image: "/task-management-dashboard.png",
       technologies: ["React", "Node.js", "Socket.io", "MongoDB"],
-      liveUrl: "https://admin-dashboard-git-master-saeed13ebrahimi82-9057s-projects.vercel.app",
+      liveUrl: "https://admin-dashboard-2r5-git-9b9f63-saeed13ebrahimi82-9057s-projects.vercel.app?_vercel_share=JPjnyFviiWQU68yARbrzxTbY8DIv8t4q",
       githubUrl: "https://github.com/se4451/admin-dashboard.git",
     },
     {

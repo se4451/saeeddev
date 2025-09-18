@@ -9,6 +9,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-}
+  output: "export", // 👈 اینو اضافه کردیم
+};
 
-export default nextConfig
+export default nextConfig;

@@ -23,7 +23,27 @@ export function AboutSection() {
         "Developed responsive web applications for various clients, collaborated with design teams, and optimized application performance.",
     },
     {
-      title: "Junior Web Developer",
+      title: "freecodecamp certificate",
+      description: (
+  <>
+    🎉 Excited to share that I’ve earned my Front-End Developer certification from freeCodeCamp
+    <br /><br />
+    Along the way:
+    <br />
+    ✨ Learned HTML, CSS, and JavaScript hands-on
+    <br />
+    ✨ Built 5 React projects and strengthened modern web development skills
+    <br />
+    ✨ Gained experience in responsive design and UX principles
+    <br /><br />
+    Looking forward to creating more real-world projects and applying my skills! 💻
+  </>
+)
+,
+      image: "/001.jpg",
+    },
+    {
+      title: "Senior Web Developer",
       company: "StartUp",
       description:
         "Built interactive web interfaces, maintained existing codebases, and learned modern development practices.",
@@ -49,7 +69,7 @@ export function AboutSection() {
               <CardContent className="p-8">
                 <h3 className="text-2xl font-bold mb-4 text-gradient">My Story</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  I'm `Saeed Ebrahimi` a passionate frontend developer with over 4 years of experience creating beautiful, functional,
+                  I'm `Saeed Ebrahimi`, a passionate frontend developer with over 4 years of experience creating beautiful, functional,
                   and user-friendly web applications. My journey started with a curiosity about how websites work, and
                   it has evolved into a deep love for crafting digital experiences.
                 </p>
@@ -86,10 +106,20 @@ export function AboutSection() {
             {experience.map((exp, index) => (
               <Card key={index} className="glass neon-glow-hover">
                 <CardContent className="p-6">
+                  {/* نمایش عکس اگر وجود داشت */}
+                  {exp.image && (
+                    <img
+                      src={exp.image}
+                      alt={exp.title}
+                      className="w-full h-48 object-cover rounded-md mb-4"
+                    />
+                  )}
                   <div className="flex justify-between items-start mb-2">
                     <h4 className="text-xl font-semibold">{exp.title}</h4>
                   </div>
-                  <p className="text-primary font-medium mb-3">{exp.company}</p>
+                  {exp.company && (
+                    <p className="text-primary font-medium mb-3">{exp.company}</p>
+                  )}
                   <p className="text-muted-foreground leading-relaxed">{exp.description}</p>
                 </CardContent>
               </Card>
